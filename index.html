@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#301667"><title>1 mois offert | Yelema</title><link rel="icon" href="img/favicon.svg">
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:300 700;font-display:swap;src:url(img/SpaceGrotesk-Variable.woff2)}
+@font-face{font-family:"Funnel Display";font-weight:300 800;font-display:swap;src:url(img/FunnelDisplay-Variable.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Space Grotesk",system-ui,sans-serif;background:#301667;color:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.equipe{position:relative;overflow:hidden;padding:0 clamp(12px,3vw,48px) 36px;border-bottom:4px solid #E9B949}
+.equipe ul{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(12px,1.7vw,28px);max-width:1320px;margin:0 auto;position:relative}
+li{text-align:center;min-width:0}
+.pend{position:relative;padding-top:var(--h);transform-origin:50% 0;animation:balance 6s ease-in-out var(--d) infinite}
+.haut{--h:64px}.bas{--h:104px}
+.fil{position:absolute;left:calc(50% - 1px);top:-20px;height:calc(var(--h) + 10px);width:2px;background:#E9B949}
+.noeud{position:absolute;z-index:2;width:58px;left:calc(50% - 29px);top:calc(var(--h) - 24px)}
+.pend img{display:block;width:100%;height:auto;aspect-ratio:33/62;object-fit:cover;object-position:50% 30%;border-radius:999px;border:4px solid #fff}
+@keyframes balance{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+li em{display:block;font-style:normal;font-weight:600;font-size:15px;color:#F6D27A;margin-top:14px;white-space:nowrap}
+li b{display:block;font:600 21px/1.25 "Funnel Display"}
+li p{font-size:14px;line-height:1.35;color:#DAD6FF;margin-top:4px}
+.court{display:none}
+.et{position:absolute;animation:brille 4s ease-in-out infinite}
+@keyframes brille{50%{opacity:.35;transform:scale(.8)}}
+.offre{background:#B7181D;padding:52px clamp(20px,5vw,72px) 60px}
+.offre>div{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center}
+.slogan{font:600 24px/1.3 "Funnel Display"}
+h1{font:700 clamp(54px,8vw,112px)/1 "Funnel Display";letter-spacing:-.02em;white-space:nowrap;margin:8px 0 14px}h1 span{color:#F6D27A}
+.sous{font:500 24px/1.35 "Funnel Display"}
+form{background:#fff;color:#301667;border-radius:28px;padding:28px;display:grid;box-shadow:0 18px 44px rgba(60,0,10,.35)}
+label{font-weight:600;font-size:15px;margin-bottom:6px}
+input{width:100%;min-height:54px;border:1.5px solid #8D86A8;border-radius:14px;padding:0 16px;font:500 17px "Space Grotesk";color:#1C0F3D;background:#fff;margin-bottom:16px}
+input::placeholder{color:#746C8E}
+input:focus-visible{outline:3px solid #8D68FA;outline-offset:1px;border-color:#301667}
+input[aria-invalid=true]{border-color:#B7181D}
+.err{color:#A3141A;font-size:14px;font-weight:600;margin:-8px 0 14px}.err:empty{display:none}
+button{min-height:56px;border:0;border-radius:999px;background:#F2C14E;color:#241052;font:700 18px "Space Grotesk";cursor:pointer;transition:background .2s}
+button:hover{background:#FFD36B}button:focus-visible{outline:3px solid #301667;outline-offset:3px}button:disabled{opacity:.6}
+.merci{text-align:center;padding:28px 8px}.merci b{display:block;font:700 30px "Funnel Display";margin-bottom:8px}.merci p{font-size:17px;line-height:1.45}
+[hidden]{display:none!important}
+footer{position:relative;overflow:hidden;background:#301667;padding:30px clamp(20px,4vw,56px);display:flex;justify-content:space-between;align-items:center;gap:18px}
+.fleur{position:absolute;width:150px;left:44%;top:-34px;fill:#4B3791;animation:tourne 70s linear infinite}@keyframes tourne{to{transform:rotate(1turn)}}
+.marque{display:flex;align-items:center;gap:12px;font-weight:700;font-size:28px;position:relative}.marque img{width:46px;height:46px;border-radius:12px}
+.liens{display:flex;gap:10px;position:relative}
+.liens a{min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 14px;border-radius:999px;border:1px solid #6F5CA6;background:#3D2378;font-weight:600;font-size:15px}.liens a:last-child{padding:0}
+.liens a:hover{background:#4B3791}.liens svg{width:18px;height:18px;flex:none}
+@media(max-width:1100px){.offre>div{grid-template-columns:minmax(0,1fr);gap:26px;max-width:560px}li em{font-size:13px}li b{font-size:18px}li p{display:none}.long{display:none}.court{display:inline}}
+@media(max-width:700px){
+.equipe{padding-bottom:20px}
+.equipe ul{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px;max-width:420px}
+li{width:calc((100% - 36px)/4)}
+.haut{--h:38px}.bas{--h:54px}li:nth-child(n+5){--h:26px}li:nth-child(6){--h:38px}
+.pend img{border-width:3px;aspect-ratio:33/56}.noeud{width:38px;left:calc(50% - 19px);top:calc(var(--h) - 16px)}
+li em{font-size:12.5px;margin-top:6px}li b{font-size:15.5px}li:nth-child(n+5){width:calc((100% - 24px)/3.6)}li:nth-child(n+5) .pend{padding-left:8%;padding-right:8%}li:nth-child(n+5){margin-top:14px}li:nth-child(n+5) .fil{top:0;height:var(--h)}
+.et{display:none}
+.offre{padding:24px 20px 34px}.offre>div{gap:20px}.slogan{font-size:17px}h1{font-size:clamp(40px,14.6vw,72px);margin:4px 0 8px}.sous{font-size:18px}
+form{padding:20px;border-radius:24px}
+footer{flex-direction:column;align-items:flex-start}.fleur{left:auto;right:-30px;top:-40px;width:130px}
+.liens{width:100%;gap:6px}.liens a{font-size:13px;padding:0 10px;gap:6px}.liens svg{width:15px;height:15px}}
+.merci:focus{outline:none}@media(max-width:1100px){.et{display:none}}
+@media(max-width:350px){.liens a{font-size:11.5px;padding:0 7px;gap:4px}.slogan{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<main>
+<section class="equipe" aria-label="Nos sept cycles métier"><svg class="et" style="left:3%;top:16%;width:18px;animation-delay:-0.0s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:18%;top:10%;width:13px;animation-delay:-0.7s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:46%;top:11%;width:13px;animation-delay:-1.4s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:74%;top:9%;width:13px;animation-delay:-2.1s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:96%;top:15%;width:18px;animation-delay:-2.8s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:2.5%;top:82%;width:15px;animation-delay:-3.5s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><svg class="et" style="left:96%;top:84%;width:16px;animation-delay:-4.2s" viewBox="0 0 24 24"><path d="M12 0C12.9 8 16 11.1 24 12 16 12.9 12.9 16 12 24 11.1 16 8 12.9 0 12 8 11.1 11.1 8 12 0Z" fill="#E9B949"/></svg><ul><li class="bas" style="--d:0.0s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/kouassi.webp" width="400" height="690" alt="Kouassi, Expert IA Commercial"></div><em>Commercial</em><b>Kouassi</b><p>Trouve vos clients et relance vos devis</p></li><li class="haut" style="--d:-0.9s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/fatima.webp" width="400" height="690" alt="Fatima, Expert IA Marketing"></div><em>Marketing</em><b>Fatima</b><p>Crée vos posts et vos campagnes</p></li><li class="bas" style="--d:-1.8s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/adjoua.webp" width="400" height="690" alt="Adjoua, Expert IA Ressources humaines"></div><em><span class=long>Ressources humaines</span><span class=court>RH</span></em><b>Adjoua</b><p>Recrute et suit vos équipes</p></li><li class="haut" style="--d:-2.7s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/djeneba.webp" width="400" height="690" alt="Djénéba, Expert IA Direction"></div><em>Direction</em><b>Djénéba</b><p>Coordonne toute l’équipe pour vous</p></li><li class="bas" style="--d:-3.6s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/mamadou.webp" width="400" height="690" alt="Mamadou, Expert IA Finance"></div><em>Finance</em><b>Mamadou</b><p>Suit vos factures et votre trésorerie</p></li><li class="haut" style="--d:-4.5s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/awa.webp" width="400" height="690" alt="Awa, Expert IA Service client"></div><em>Service client</em><b>Awa</b><p>Répond à vos clients et suit leurs demandes</p></li><li class="bas" style="--d:-5.4s"><div class="pend"><i class="fil"></i><svg class="noeud" viewBox="0 0 140 80" aria-hidden="true"><path d="M70 40C40 0 8 4 12 38S45 72 70 40C95 72 124 72 128 38S100 0 70 40Z" fill="#E9B949"/><path d="M62 44 46 78 62 72 70 50 78 72 94 78 78 44Z" fill="#C8932B"/><rect x="59" y="29" width="22" height="22" rx="6" fill="#F6D27A"/></svg><img src="img/alioune.webp" width="400" height="690" alt="Alioune, Expert IA Investissement"></div><em>Investissement</em><b>Alioune</b><p>Analyse vos projets et vos dossiers</p></li></ul></section>
+<section class="offre"><div>
+<div><p class="slogan">Votre entreprise, décuplée par l’IA.</p><h1><span>1 mois</span> offert</h1><p class="sous">avec l’Expert IA de votre choix, <span style="white-space:nowrap">dès janvier 2027</span></p></div>
+<form id="form" novalidate>
+<div id="champs" style="display:grid"><label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" placeholder="Aïcha Koné" aria-describedby="e-nom"><p class="err" id="e-nom" role="alert"></p>
+<label for="contact">Votre email ou téléphone</label><input id="contact" name="contact" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="aicha@entreprise.ci" aria-describedby="e-contact"><p class="err" id="e-contact" role="alert"></p>
+<button type="submit">Réserver mon mois offert</button><p class="err" id="e-envoi" role="alert" style="margin:12px 0 0"></p></div>
+<div class="merci" id="merci" tabindex="-1" hidden><b>C’est réservé !</b><p>On vous contacte début janvier.<br>Joyeux Noël 🎄</p></div>
+</form></div></section>
+</main>
+<footer><svg class="fleur" viewBox="0 0 481.89 429.85" aria-hidden="true"><rect x="194.28" y="-26.02" width="93.34" height="481.89" rx="46.67" transform="translate(139.74 -91.68) rotate(30)"/><rect x="194.28" y="-26.02" width="93.34" height="481.89" rx="46.67" transform="translate(557.07 280.58) rotate(150)"/><rect x="194.28" y="-26.02" width="93.34" height="481.89" rx="46.67" transform="translate(455.87 -26.02) rotate(90)"/></svg><a class="marque" href="https://yelema.ai" target="_blank" rel="noopener"><img src="img/favicon.svg" alt="">Yelema</a>
+<div class="liens"><a href="mailto:contact@yelema.ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@yelema.ai</a>
+<a href="https://yelema.ai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>yelema.ai</a>
+<a href="https://www.linkedin.com/company/yelemaai/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a></div></footer>
+<script>
+/* Réservation : même adresse que la page en ligne. Hors de yelema.ai (aperçu), rien n'est envoyé. */
+const ENVOI=/(^|\.)yelema\.ai$/.test(location.hostname)?"/api/noel/reservation":"";
+const $=i=>document.getElementById(i);
+const dire=(c,m)=>{$("e-"+c).textContent=m;$(c).setAttribute("aria-invalid",String(!!m))};
+["nom","contact"].forEach(c=>$(c).addEventListener("input",()=>dire(c,"")));
+$("form").addEventListener("submit",async e=>{e.preventDefault();
+ const nom=$("nom").value.trim(),v=$("contact").value.trim(),mail=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v),num=v.replace(/[\s.()-]/g,"").replace(/^00/,"+"),tel=/^\+?\d{8,15}$/.test(num);
+ dire("nom",nom?"":"Indiquez votre nom");dire("contact",mail||tel?"":"Indiquez un email ou un numéro valide");
+ if(!nom)return $("nom").focus();if(!mail&&!tel)return $("contact").focus();
+ const b=e.target.querySelector("button");b.disabled=true;$("e-envoi").textContent="";
+ const fiche={nom,canal:mail?"email":"telephone",contact:mail?v:num[0]==="+"?num:"+225 "+num,expert:"",carte:"mois-offert-v2",page:location.href,date:new Date().toISOString()};
+ try{if(ENVOI){const r=await fetch(ENVOI,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(fiche)});if(!r.ok)throw 0}
+  $("champs").style.display="none";$("merci").hidden=false;$("merci").focus()}
+ catch(_){b.disabled=false;$("e-envoi").textContent="L’envoi n’a pas marché. Réessayez ou écrivez à contact@yelema.ai"}});
+</script></body></html>
